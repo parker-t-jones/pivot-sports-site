@@ -124,6 +124,30 @@ li {
   color: var(--color-on-accent);
 }
 
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.cta-secondary {
+  border: 1px solid var(--color-accent-border);
+  background: transparent;
+  color: var(--color-accent);
+}
+
+.cta-secondary:hover,
+.cta-secondary:focus-visible {
+  background: var(--color-accent-muted);
+  color: var(--color-accent);
+}
+
+.cta-note {
+  margin: var(--space-md) 0 0;
+  color: var(--color-text-tertiary);
+  font-size: 14px;
+}
+
 .steps {
   display: grid;
   gap: var(--space-md);
@@ -204,4 +228,10 @@ footer {
 
 footer p {
   margin: 0;
+}
+
+footer .disclaimer {
+  margin-top: var(--space-sm);
+  color: var(--color-text-tertiary);
+  font-size: 12px;
 }
